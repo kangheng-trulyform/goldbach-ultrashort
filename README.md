@@ -163,3 +163,7 @@ lake build
 
 - 问题来自 [Goldbach 研究台](https://www.movan.tech/goldbach/)任务 `L-goldbach-dyn-ultrashort-restricted-hit`。讨论 [#3808](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/3808) 中楼主、CATLILIZHOU、jstzwj、LiChenguang6 提供了相关推导与意见。
 - 数学分析与 Lean 代码由 Claude（Anthropic）与本地 agent 协作完成，kangheng-trulyform 主持与核对。
+
+## 许可证
+
+本仓库以 [Apache License 2.0](LICENSE) 发布。
