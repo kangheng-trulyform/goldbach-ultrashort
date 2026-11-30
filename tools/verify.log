@@ -1,0 +1,17 @@
+== OppermannAndR53.lean
+'UltrashortRestrictedHitResearch.oppermannesque_of_restricted_hit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UltrashortRestrictedHitResearch.ConditionalR.RestrictedHit53_of_H1_H2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit=0 seconds=273
+== RHLogBand.lean
+'UltrashortRestrictedHitRH.restrictedHitLogBand_of_vonKoch_Li' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit=0 seconds=248
+== DenseOppermannCut.lean
+'UltrashortGoldbach.frozen_of_denseOppermann_li' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 seconds=143
+done
